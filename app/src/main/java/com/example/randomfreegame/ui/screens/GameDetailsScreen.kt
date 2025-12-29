@@ -1,6 +1,5 @@
 package com.example.randomfreegame.ui.screens
 
-import android.net.Uri
 import androidx.browser.customtabs.CustomTabsIntent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -43,6 +42,7 @@ import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import coil.compose.AsyncImage
 import com.example.randomfreegame.ui.components.AttributionFooter
 import com.example.randomfreegame.ui.viewmodel.GameDetailsViewModel
+import androidx.core.net.toUri
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -154,7 +154,7 @@ fun GameDetailsScreen(
                                 onClick = {
                                     details.gameUrl?.let {
                                         CustomTabsIntent.Builder().build()
-                                            .launchUrl(context, Uri.parse(it))
+                                            .launchUrl(context, it.toUri())
                                     }
                                 },
                                 enabled = !details.gameUrl.isNullOrBlank()

@@ -50,7 +50,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -67,7 +66,6 @@ import coil.compose.AsyncImage
 import com.example.randomfreegame.domain.model.GameSummary
 import com.example.randomfreegame.ui.components.AttributionFooter
 import com.example.randomfreegame.ui.viewmodel.HomeViewModel
-import com.example.randomfreegame.ui.viewmodel.SwipeAction
 import kotlinx.coroutines.flow.distinctUntilChanged
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalAnimationApi::class)
